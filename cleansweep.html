@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanSweep Case Study</title>
+    <style>
+        /* --- FINTECH ORANGE THEME --- */
+        :root {
+            --primary: #ea580c; /* Burnt Orange */
+            --dark-bg: #1c1917;
+            --light-bg: #fff7ed;
+        }
+        body { font-family: 'Courier New', monospace; line-height: 1.6; color: #292524; background: var(--light-bg); margin: 0; }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+        
+        .nav-back { text-decoration: none; color: #57534e; font-weight: bold; margin-bottom: 2rem; display: block; }
+        
+        .project-header { background: var(--dark-bg); color: white; padding: 3rem; border-radius: 4px; margin-bottom: 2rem; }
+        .project-header h1 { font-family: 'Segoe UI', sans-serif; margin: 0; }
+        .badge { background: var(--primary); color: white; padding: 2px 8px; font-size: 0.8rem; vertical-align: middle; }
+
+        h2 { border-bottom: 3px solid var(--primary); display: inline-block; margin-top: 2rem; }
+        
+        /* LIVE PROJECT SECTION */
+        .repo-link-box {
+            border: 2px dashed #a8a29e;
+            padding: 2rem;
+            margin-top: 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+        }
+        .btn-repo {
+            background: var(--dark-bg);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: bold;
+        }
+        .btn-repo:hover { background: var(--primary); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="nav-back">&larr; Back to Hub</a>
+
+        <div class="project-header">
+            <h1>CleanSweep <span class="badge">v1.0</span></h1>
+            <p>FinOps AI Agent for Cloud Audits</p>
+        </div>
+
+        <div>
+            <h2>// The Mission</h2>
+            <p>Cloud bills are opaque. CleanSweep uses Python and AI to scan AWS/Azure accounts for "zombie resources" that cost money but aren't used.</p>
+
+            <h2>// Tech Stack</h2>
+            <ul>
+                <li>Electron (Desktop App)</li>
+                <li>Python & Boto3</li>
+                <li>OpenAI API</li>
+            </ul>
+
+            <div class="repo-link-box">
+                <div>
+                    <strong>Interested in the product?</strong><br>
+                    View the website to download the demo.
+                </div>
+                <a href="https://deepakfwd247.github.io/CleanSweep-Website/" class="btn-repo" target="_blank">View on Website</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

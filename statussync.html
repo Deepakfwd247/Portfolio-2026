@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StatusSync Case Study</title>
+    <style>
+        /* --- SAAS BLUE THEME --- */
+        :root {
+            --primary: #2563eb; /* Royal Blue */
+            --primary-light: #eff6ff;
+            --text-dark: #1e3a8a;
+            --text-body: #475569;
+        }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.8; color: var(--text-body); margin: 0; background: #fff; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        
+        .nav-back { text-decoration: none; color: var(--text-body); font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 2rem; }
+        .nav-back:hover { color: var(--primary); }
+
+        .hero { background: var(--primary-light); padding: 4rem 2rem; border-radius: 20px; text-align: center; margin-bottom: 3rem; }
+        .hero h1 { color: var(--text-dark); font-size: 2.8rem; margin: 0 0 1rem 0; }
+        
+        .content h2 { color: var(--text-dark); margin-top: 2rem; }
+        
+        /* LIVE PROJECT SECTION */
+        .live-link-box {
+            background: #1e293b;
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 3rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .btn-live {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: transform 0.2s;
+        }
+        .btn-live:hover { transform: translateY(-2px); background: #1d4ed8; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="nav-back">&larr; Back to Portfolio</a>
+        
+        <div class="hero">
+            <h1>StatusSync</h1>
+            <p>Automating client communication for software agencies.</p>
+        </div>
+
+        <div class="content">
+            <h2>The Problem</h2>
+            <p>Clients don't understand Git commits or Jira tickets. Agencies waste hours translating "technical updates" into "human updates".</p>
+            
+            <h2>The Solution</h2>
+            <p>A Vercel-hosted SaaS that listens to Jira webhooks. It uses AI to rewrite technical tasks into client-friendly summaries.</p>
+            
+            <div class="live-link-box">
+                <h3>See it in Action</h3>
+                <p>Check out the landing page or the listing.</p>
+                <a href="https://status-sync-ten.vercel.app/" class="btn-live" target="_blank">Visit StatusSync Website &nearr;</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
